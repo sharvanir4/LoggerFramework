@@ -1,0 +1,12 @@
+2025-09-30T04:51:43.576479Z main [INFO]  - defaultLogger : Default logger being used
+2025-09-30T04:51:43.581399Z main [ERROR]  - defaultLogger : This error message should appear
+2025-09-30T04:51:43.581463Z main [INFO]  - defaultLogger : Default logger being used
+2025-09-30T04:51:43.581506Z main [DEBUG]  - defaultLogger : This debug message will now appear
+2025-09-30T05:37:02.898614Z main [INFO]  - defaultLogger : Default logger being used
+2025-09-30T05:37:02.899530Z main [ERROR]  - defaultLogger : This error message should appear
+2025-09-30T05:37:02.899594Z main [INFO]  - defaultLogger : Default logger being used
+2025-09-30T05:37:02.899602Z main [DEBUG]  - defaultLogger : This debug message will now appear
+2025-09-30T05:38:16.020327Z main [INFO]  - defaultLogger : Default logger being used
+2025-09-30T05:38:16.021326Z main [ERROR]  - defaultLogger : This error message should appear
+2025-09-30T05:38:16.021403Z main [INFO]  - defaultLogger : Default logger being used
+2025-09-30T05:38:16.021411Z main [DEBUG]  - defaultLogger : This debug message will now appear
